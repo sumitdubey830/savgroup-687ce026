@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { CheckCircle2, Target, Heart, Award } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { pageLinks } from "@/lib/seo";
-import teamImg from "@/assets/worker-team.jpg";
+import teamImg from "@/assets/crew-site-team.jpg";
 import founderSiraj from "@/assets/founder-sirajuddin.jpg";
 import founderAshish from "@/assets/founder-ashish.jpg";
 import founderVictoria from "@/assets/founder-victoria.jpg";
@@ -41,7 +41,7 @@ function About() {
 
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-          <img src={teamImg} alt="Sav Group team" className="rounded-2xl shadow-elegant w-full h-[520px] object-cover" loading="lazy" width={1024} height={1024} />
+          <img src={teamImg} alt="Sav Group deployed workforce on site" className="rounded-2xl shadow-elegant w-full aspect-[4/3] object-cover object-center" loading="lazy" width={1490} height={1100} />
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-navy mb-6">{t("ap.story.title")}</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">{t("ap.story.p1")}</p>
