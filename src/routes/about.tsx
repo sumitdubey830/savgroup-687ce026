@@ -3,9 +3,10 @@ import { CheckCircle2, Target, Heart, Award } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { pageLinks } from "@/lib/seo";
 import teamImg from "@/assets/crew-site-team.jpg";
-import founderSiraj from "@/assets/founder-sirajuddin.jpg";
-import founderAshish from "@/assets/founder-ashish.jpg";
-import founderVictoria from "@/assets/founder-victoria.jpg";
+import teamVikash from "@/assets/team-vikash.jpg";
+import teamSiraj from "@/assets/team-sirajuddin.jpg";
+import teamVictoria from "@/assets/team-victoria.jpg";
+import teamAshish from "@/assets/team-ashish.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -88,20 +89,20 @@ function About() {
             <h2 className="text-4xl md:text-5xl font-bold text-navy mt-3">{t("ap.founders.title")}</h2>
             <p className="text-muted-foreground mt-5">{t("ap.founders.subtitle")}</p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { img: founderSiraj, name: t("ap.f1.name"), role: t("ap.f1.role"), bio: t("ap.f1.bio") },
-              { img: founderAshish, name: t("ap.f2.name"), role: t("ap.f2.role"), bio: t("ap.f2.bio") },
-              { img: founderVictoria, name: t("ap.f3.name"), role: t("ap.f3.role"), bio: t("ap.f3.bio") },
-            ].map((f) => (
-              <article key={f.name} className="bg-background border border-border rounded-2xl overflow-hidden shadow-elegant hover:translate-y-[-4px] transition-transform">
+              { img: teamVikash, name: t("ap.t1.name"), role: t("ap.t1.role") },
+              { img: teamSiraj, name: t("ap.t2.name"), role: t("ap.t2.role") },
+              { img: teamVictoria, name: t("ap.t3.name"), role: t("ap.t3.role") },
+              { img: teamAshish, name: t("ap.t4.name"), role: t("ap.t4.role") },
+            ].map((member) => (
+              <article key={member.name} className="group bg-background border border-border rounded-2xl overflow-hidden shadow-elegant hover:translate-y-[-4px] transition-transform">
                 <div className="aspect-[4/5] overflow-hidden bg-secondary">
-                  <img src={f.img} alt={f.name} className="w-full h-full object-cover" loading="lazy" />
+                  <img src={member.img} alt={member.name} className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />
                 </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-navy">{f.name}</h3>
-                  <p className="text-gold text-xs uppercase tracking-wider font-semibold mt-1">{f.role}</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed mt-4">{f.bio}</p>
+                <div className="p-5 text-center border-t border-border/60">
+                  <h3 className="text-lg font-bold text-navy">{member.name}</h3>
+                  <p className="text-gold text-xs uppercase tracking-[0.14em] font-semibold mt-1.5">{member.role}</p>
                 </div>
               </article>
             ))}
