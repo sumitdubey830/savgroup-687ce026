@@ -174,18 +174,29 @@ function BlogsIndexPage() {
           <div className="flex flex-wrap gap-2.5 mb-12">
             {BLOG_CATEGORIES.map((category) => {
               const active = activeCategory === category;
+              const count =
+                category === "All"
+                  ? BLOG_POSTS.length
+                  : BLOG_POSTS.filter((p) => p.category === category).length;
               return (
                 <button
                   key={category}
                   type="button"
                   onClick={() => setActiveCategory(category)}
-                  className={`px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider border transition-all cursor-pointer ${
+                  className={`px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider border transition-all cursor-pointer inline-flex items-center gap-2 ${
                     active
                       ? "bg-navy text-primary-foreground border-navy shadow-sm"
                       : "bg-background text-navy/80 border-border hover:border-gold hover:text-navy"
                   }`}
                 >
-                  {catLabel(category)}
+                  <span>{catLabel(category)}</span>
+                  <span
+                    className={`text-[10px] px-1.5 py-0.5 rounded-full ${
+                      active ? "bg-gold/25 text-gold" : "bg-secondary text-muted-foreground"
+                    }`}
+                  >
+                    {count}
+                  </span>
                 </button>
               );
             })}

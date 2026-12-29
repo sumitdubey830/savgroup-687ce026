@@ -4,6 +4,12 @@ import imgScreeningHall from "@/assets/blog/screening_hall.jpg";
 import imgTradeWelder from "@/assets/blog/trade_test_welder.jpg";
 import imgMoscowDocs from "@/assets/gallery-moscow-documents.jpg";
 import imgWinterSite from "@/assets/gallery-winter-site.png";
+import imgTeamArrival from "@/assets/gallery-team-arrival.jpg";
+import imgWeldSamples from "@/assets/blog/weld_test_samples.jpg";
+import imgSteelStructure from "@/assets/blog/steel_structure_site.jpg";
+import imgMoscowWelcome from "@/assets/blog/moscow_airport_welcome.jpg";
+import imgBlueprintInterview from "@/assets/blog/blueprint_interview.jpg";
+import imgAirportDeparture from "@/assets/gallery-airport-arrival.jpg";
 
 export type BlogCategory =
   | "Job Seekers"
@@ -550,6 +556,436 @@ export const BLOG_POSTS: BlogPost[] = [
         question: "Which regions does SAV Group currently mobilize workers to?",
         answer:
           "We mobilize skilled and general manpower from India to Russia & CIS (Kazakhstan, Armenia, Uzbekistan), Europe & Balkans (Greece, Romania, Germany, Croatia, Serbia, Poland), and the GCC (UAE, Saudi Arabia, Oman, Qatar, Bahrain, Kuwait).",
+      },
+    ],
+  },
+  {
+    slug: "fake-overseas-job-agents-india-how-to-verify-mea-license",
+    title: "Fake Overseas Job Agents in India: 7 Red Flags & How to Verify an MEA License in 2 Minutes",
+    titleRu: "Фальшивые кадровые агенты в Индии: 7 тревожных признаков и как проверить лицензию МИД за 2 минуты",
+    excerpt:
+      "Before handing over your passport or paying any fee for a job in Russia, Europe, or the Gulf, use this 2-minute MEA eMigrate verification guide to protect yourself and your family.",
+    excerptRu:
+      "Прежде чем передавать паспорт или оплачивать услуги по трудоустройству в РФ, Европе или странах Залива, проверьте лицензию агентства за 2 минуты.",
+    category: "Visa & Compliance",
+    date: "December 2026",
+    isoDate: "2026-12-26",
+    readTime: "6 min read",
+    author: "SAV Group Compliance Desk",
+    authorRole: "Mumbai & Moscow Legal Team",
+    image: imgTeamArrival,
+    imageAlt: "Verified Indian workers holding official employment documents and passports upon arrival in Russia with SAV Group",
+    audience: "candidate",
+    keywords: [
+      "verify MEA license recruitment agency India",
+      "fake overseas job agent scam India",
+      "check genuine Russia job agency India",
+      "eMigrate recruiting agent check",
+    ],
+    intro:
+      "Every week, skilled Indian welders, fitters, and drivers lose hard-earned savings to unregistered WhatsApp sub-agents promising 'instant visas' or 'guaranteed Europe and Russia jobs in 10 days.' The good news: spotting a genuine, government-authorized Recruiting Agent takes less than two minutes if you know what to verify.",
+    sections: [
+      {
+        heading: "1. The 7 Biggest Red Flags of a Fake Overseas Job Agent",
+        bullets: [
+          "Promising travel on a Tourist or Business Visa with a promise to 'convert it to a work permit after landing.' In Russia and Europe, tourist visas cannot legally be converted into work visas.",
+          "Refusing to share an official Ministry of External Affairs (MEA) Registration Certificate number or company CIN.",
+          "Operating only from a personal WhatsApp number or Gmail address with no verifiable physical office, corporate website, or registered company name.",
+          "Asking for full payment upfront into a personal UPI/bank account before any practical trade test, client interview, or written offer letter.",
+          "Zero trade testing — legitimate EPC and industrial employers never sponsor visas for welders, pipe fitters, or operators without verifying their skill first.",
+          "Refusing to show a written employment contract detailing salary, overtime, accommodation, and medical insurance.",
+          "Pressuring you to decide 'today only' with fake urgency so you don't have time to check their license.",
+        ],
+      },
+      {
+        heading: "2. How to Verify Any Indian Recruitment Agency in 2 Minutes",
+        paragraphs: [
+          "Under India's Emigration Act, every company recruiting Indian citizens for overseas jobs must hold a valid Recruiting Agent (RA) Registration Certificate issued by the Protector General of Emigrants (Ministry of External Affairs).",
+        ],
+        table: {
+          headers: ["Verification Step", "What to Check", "SAV Group Verified Record"],
+          rows: [
+            ["1. MEA RA License No.", "Must be active with a valid expiry date and capacity tier (100, 300, or 1000+).", "B-3554/MUM/COM/1000+/5/11559/2026 (1000+ Tier, valid 21-10-2026 to 07-10-2031)"],
+            ["2. Corporate CIN", "Check company registration on the Ministry of Corporate Affairs (MCA) portal.", "SAV Group Private Limited — CIN: U78100MR2026PTC475566"],
+            ["3. Office & Presence", "Confirm an active physical office and official domain website.", "Office No. 04, Huda Park, Thane, Mumbai · savgroups.com"],
+            ["4. Destination Partner", "Verify who receives and legalizes you after landing abroad.", "OOO SAV Group (INN 9729422007) & IP Shishenya V.Y. (INN 61320476222), Moscow"],
+          ],
+        },
+        callout: {
+          title: "What the '1000+' Tier in an MEA License Actually Means",
+          body: "Not all licensed agencies are equal. A '1000+' tier license requires the highest bank guarantee with the Government of India and authorizes the company to mobilize large-scale project workforces legally — giving both workers and foreign employers institutional protection.",
+        },
+      },
+      {
+        heading: "3. What a Genuine Deployment Looks Like",
+        paragraphs: [
+          "With a legitimate dual-country operator like SAV Group, you know the exact project, pass a real trade test, receive notarized translations and official embassy visa stamping, travel with a coordinated batch, and are met directly inside the destination airport with your paperwork in hand.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a Russia tourist visa be converted into a work visa after I reach Moscow?",
+        answer:
+          "No. Working on a tourist or business visa in Russia is illegal and leads to detention, fines, and multi-year deportation bans. Always wait for a proper MVD work invitation and employment visa stamped in India.",
+      },
+      {
+        question: "How can I check if a job offer claiming to be from SAV Group is genuine?",
+        answer:
+          "Only trust communications linked to savgroups.com, contact@savgroups.com, or our official Mumbai and Moscow offices listed on our Contact page. Never send funds to unverified third-party individuals.",
+      },
+    ],
+  },
+  {
+    slug: "inside-a-6g-welder-and-fitter-trade-test-india",
+    title: "Inside an Overseas 6G Welder & Pipe Fitter Trade Test: Why 60% Fail (And How to Pass)",
+    titleRu: "Внутри практического теста сварщиков 6G и монтажников в Индии: почему 60% не проходят и как сдать с первого раза",
+    excerpt:
+      "Real photos from our testing floor and insider scoring criteria used by Russian, European, and GCC welding inspectors — from root penetration to blueprint checks.",
+    excerptRu:
+      "Реальные фото сварочных образцов и критерии оценки зарубежных инженеров: провар корня шва, контроль дефектов и чтение чертежей.",
+    category: "Skills & Training",
+    date: "December 2026",
+    isoDate: "2026-12-24",
+    readTime: "7 min read",
+    author: "SAV Group Technical Desk",
+    authorRole: "Engineering & Trade Assessment",
+    image: imgWeldSamples,
+    imageAlt: "Welded steel test plates marked OK after practical welder trade evaluation at SAV Group testing center",
+    audience: "candidate",
+    keywords: [
+      "6G welder trade test India",
+      "how to pass overseas welding test",
+      "pipe fitter client interview questions",
+      "welding coupon inspection OK",
+    ],
+    intro:
+      "Look closely at the steel test plates in the photo above — each plate marked 'OK' in white chalk earned a welder an international job contract. In a typical overseas client trade test in India, more than half of applicants fail within the first 45 minutes — not because they lack years of experience, but because they overlook strict international inspection habits.",
+    sections: [
+      {
+        heading: "1. What Happens During a Real 4-Day Client Trade Test",
+        paragraphs: [
+          "On major mobilizations like our 320-person Chelyabinsk industrial project, foreign client engineers fly directly to India alongside SAV Group's technical evaluators. Every candidate is tested hands-on across practical stations rather than hired off a CV.",
+        ],
+        table: {
+          headers: ["Trade Category", "Practical Test Task", "Top Reasons Candidates Fail"],
+          rows: [
+            ["6G / TIG / MIG / ARC Welders", "Root, hot pass, fill, and cap on beveled pipe or plate coupons per WPS.", "Incomplete root fusion, undercut, slag inclusion, porosity, or failing to clean between passes."],
+            ["Pipe Fitters & Fabricators", "Read an isometric drawing, calculate cut lengths, bevel, and tack-align pipe spool.", "Misreading flange orientation, wrong 45°/90° offset math, or sloppy root-gap spacing."],
+            ["Structural Steel & Rebar Crews", "Interpret structural bar-bending schedules and tie/assemble accurate cages under timer.", "Wrong overlap length, loose ties, or ignoring drawing dimensions."],
+          ],
+        },
+      },
+      {
+        heading: "2. Five Details Foreign Welding Inspectors Check Immediately",
+        bullets: [
+          "Pre-Weld Preparation: Checking root gap (typically 2.5–3.2 mm), land thickness, and grinding mill scale cleanly before striking an arc.",
+          "Inter-Pass Cleaning: Wire-brushing and chipping slag thoroughly between passes — inspectors watch your discipline even before the final weld is cool.",
+          "Consistent Cap Profile: Uniform bead width, smooth tie-ins without cold lap, and controlled reinforcement height (neither too flat nor overly convex).",
+          "Machine Setup Confidence: Knowing how to dial your own amperage, polarity, and gas flow without guessing.",
+          "PPE & Safety Habits: Putting on gloves, auto-darkening hood, safety shoes, and fire-resistant sleeves automatically without being reminded.",
+        ],
+      },
+      {
+        heading: "3. How to Prepare 1 Week Before Your Trade Test",
+        paragraphs: [
+          "Spend two days practicing on scrap pipe in fixed 45-degree (6G) position, review basic isometric symbols and metric measurements (millimeters, not just inches — Russia and Europe work strictly in metric), and get a good night's sleep before the test day.",
+        ],
+        callout: {
+          title: "Why SAV Group Runs Strict Pre-Screening Before Client Arrival",
+          body: "We pre-test candidates in our partner Indian workshops first so you know if your weld quality meets international standards before facing foreign engineers — giving serious tradespeople their strongest chance to get stamped 'OK' and selected.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: "Do Russian and European employers use inches or millimeters on blueprints?",
+        answer:
+          "Almost all Russian and European industrial drawings use the metric system (millimeters and meters). Practicing quick metric measurements gives you a huge advantage over candidates who only know feet and inches.",
+      },
+      {
+        question: "Are welding helmets and consumables provided at the test center?",
+        answer:
+          "Yes, SAV Group's partner trade-test workshops provide machines, electrodes/filler wire, steel plates/pipes, and standard PPE — though experienced welders often prefer bringing their own comfortable gloves and hood.",
+      },
+    ],
+  },
+  {
+    slug: "highest-paying-blue-collar-trades-abroad-for-indians-2026",
+    title: "Top 10 Highest-Paying Skilled Trades Abroad for Indians in 2026 (Russia, Europe & GCC)",
+    titleRu: "Топ-10 самых высокооплачиваемых рабочих профессий за рубежом для граждан Индии в 2026 году",
+    excerpt:
+      "Which hands-on technical skills earn the highest overseas packages right now? Compare demand, contract terms, and career progression across Russia, Europe, and the Gulf.",
+    excerptRu:
+      "Какие технические и строительные специальности наиболее востребованы и лучше всего оплачиваются в России, Европе и странах Персидского залива.",
+    category: "Job Seekers",
+    date: "December 2026",
+    isoDate: "2026-12-20",
+    readTime: "6 min read",
+    author: "SAV Group Recruitment Desk",
+    authorRole: "Global Workforce Insights",
+    image: imgSteelStructure,
+    imageAlt: "Large-scale industrial steel structure and concrete floor completed on Project VSZhM with SAV Group workforce",
+    audience: "both",
+    keywords: [
+      "highest paying blue collar jobs abroad for Indians",
+      "best skilled trades for Russia Europe Gulf 2026",
+      "welder electrician crane operator salary abroad",
+      "overseas construction careers from India",
+    ],
+    intro:
+      "Global megaprojects — from industrial plants and steel complexes in Russia to infrastructure corridors in Europe and the GCC — are competing fiercely for certified Indian technicians. While general labor offers an entry point abroad, specialized trades command significantly higher pay, better housing, and faster contract renewals.",
+    sections: [
+      {
+        heading: "1. The 10 Most In-Demand Skilled Trades Across Global Corridors",
+        table: {
+          headers: ["Rank & Trade", "Top Hiring Regions", "What Unlocks Top Pay Bands"],
+          rows: [
+            ["1. 6G / TIG / Multi-Process Welders", "Russia, GCC, Europe", "Alloy/stainless pipe experience & X-ray/RT-pass weld quality."],
+            ["2. Heavy Crane & Excavator Operators", "Russia, Saudi Arabia, UAE", "Valid heavy license + proven multi-ton crane or mining fleet hours."],
+            ["3. Industrial Pipe Fitters & Fabricators", "Russia, Qatar, Romania", "Independent isometric blueprint reading & spool fabrication."],
+            ["4. HV / MV Industrial Electricians", "Europe, GCC, Russia", "Switchgear termination, cable glanding, and schematic troubleshooting."],
+            ["5. Structural Steel Erectors & Riggers", "Russia, Poland, Oman", "Working-at-height certification + heavy lift signaling discipline."],
+            ["6. Site Foremen & Chargehands (ITR)", "Russia, GCC, Balkans", "Leading 15–30 workers + clear English/Russian site communication."],
+            ["7. Millwrights & Plant Mechanics", "Russia, Germany, UAE", "Rotating equipment alignment, pumps, compressors, and preventive maintenance."],
+            ["8. HVAC Ducting & Chiller Technicians", "GCC, Europe", "Commercial chiller servicing, brazing, and BMS familiarity."],
+            ["9. Shuttering Carpenters & Steel Fixers", "Russia, Greece, Croatia", "Fast, accurate heavy slab & bridge formwork reading drawings."],
+            ["10. Heavy Dump-Truck & Trailer Drivers", "Russia, GCC, Europe", "Clean heavy-vehicle license and winter/mine haulage experience."],
+          ],
+        },
+      },
+      {
+        heading: "2. Why Specialized Trades Out-Earn General Roles by 40–80%",
+        paragraphs: [
+          "Employers face the biggest schedule bottlenecks in technical execution — one delayed welding bay or crane lift can hold up 50 civil workers. Because of that multiplier effect, foreign contractors gladly invest in VKS visas, higher overtime rates, and multi-year retention bonuses for verified specialists.",
+        ],
+      },
+      {
+        heading: "3. How to Move Up from Helper to Senior Technician",
+        bullets: [
+          "Document every overseas project with experience certificates and clear trade titles.",
+          "Upgrade from single-process (ARC only) to dual/multi-process (TIG + ARC or MIG + Flux-Core).",
+          "Build functional English workplace vocabulary — bilingual chargehands and foremen are the fastest-promoted roles on SAV Group projects.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need a college degree to earn a strong salary abroad?",
+        answer:
+          "No. ITI diplomas, NCVT certificates, or documented hands-on workshop proficiency paired with passing a practical trade test are what EPC employers prioritize for technical trades.",
+      },
+      {
+        question: "Which region is hiring the largest batches of Indian construction workers right now?",
+        answer:
+          "Russia and the GCC currently lead large-batch industrial and civil mobilizations (50 to 700+ workers per project), while European and Balkan corridors (Greece, Romania, Croatia, Serbia, Poland) have steady demand for certified welders, fitters, and civil teams.",
+      },
+    ],
+  },
+  {
+    slug: "indian-workers-first-7-days-in-russia-what-really-happens",
+    title: "Your First 7 Days in Russia as an Indian Worker: Airport Pickup to First Shift",
+    titleRu: "Первые 7 дней в России для работника из Индии: от встречи в аэропорту до выхода на смену",
+    excerpt:
+      "Nervous about flying abroad for the first time? Here is the exact day-by-day journey every SAV Group batch experiences from landing in Moscow to starting work safely.",
+    excerptRu:
+      "Подробный разбор первой недели в России: встреча координатором в аэропорту, заселение, регистрация, медкомиссия, банковская карта и выход на объект.",
+    category: "Country Guides",
+    date: "December 2026",
+    isoDate: "2026-12-15",
+    readTime: "6 min read",
+    author: "SAV Group Russia Desk",
+    authorRole: "Moscow Arrival & Coordination",
+    image: imgMoscowWelcome,
+    imageAlt: "SAV Group Director Victoria Shishenya welcoming a newly arrived batch of Indian specialists at a Moscow airport",
+    audience: "both",
+    keywords: [
+      "Indian workers arriving in Moscow airport",
+      "first week in Russia work visa process",
+      "SNILS dactyloscopy migration registration Russia",
+      "SAV Group Moscow support",
+    ],
+    intro:
+      "For many skilled technicians and their families back in India, the biggest worry isn't the work itself — it's what happens the moment the airplane doors open in a foreign country. On SAV Group deployments, nobody is ever left guessing at the airport or navigating Russian government offices alone.",
+    sections: [
+      {
+        heading: "Day 1: Airport Reception, Charter Transfer & Hostel Check-In",
+        paragraphs: [
+          "The moment your flight lands in Moscow (such as Sheremetyevo International Airport), our Russian leadership and bilingual coordinators wait directly outside arrivals with an official welcome banner. After checking passports and migration cards issued at border control, the group boards a pre-arranged charter bus directly to the project hostel or camp for a hot meal and rest.",
+        ],
+      },
+      {
+        heading: "Days 2–5: Complete Legalization, Banking & SIM Cards",
+        paragraphs: [
+          "Rather than leaving workers to figure out Russian bureaucracy, our coordinators escort the entire batch step by step through mandatory statutory formalities:",
+        ],
+        table: {
+          headers: ["Timeline", "Mandatory Milestone", "How SAV Group Supports You"],
+          rows: [
+            ["Day 1–2", "Migration Registration", "Official registration filed at your hostel/camp address within legal deadlines."],
+            ["Day 2", "Russian SIM Card & Bank Account", "Local 4G SIM activated so you can video-call family immediately, plus salary bank card setup."],
+            ["Day 2–3", "Russian Medical Commission", "Organized group clinic visit (1-day exam; official results issued in ~5 days)."],
+            ["Day 3–4", "SNILS & Gosuslugi Profile", "Social insurance registration required for legal payroll and employment records."],
+            ["Day 4–7", "Fingerprinting (Dactyloscopy) & Work Permit", "Escorted visit to the Moscow/regional migration center to receive your final work card."],
+          ],
+        },
+      },
+      {
+        heading: "Day 6–7: PPE Issue, Safety Induction & First Shift",
+        paragraphs: [
+          "Once documents are cleared, you receive full project PPE (insulated coveralls, helmet, safety boots, high-vis vest, gloves), complete a translated site safety briefing, meet your site foreman and SAV Group coordinator, and begin work on a clean, structured schedule.",
+        ],
+        callout: {
+          title: "24/7 Coordinator Support for the First 6 Months",
+          body: "SAV Group stays actively involved long after Week 1. Our bilingual coordinators hold weekly syncs with site management and remain reachable for camp, payroll, medical, or workplace questions throughout your first 6 months in Russia.",
+        },
+      },
+    ],
+    faqs: [
+      {
+        question: "Will I be able to call my family in India on Day 1?",
+        answer:
+          "Yes. Airport Wi-Fi is available immediately upon landing, hostel Wi-Fi is provided, and our team arranges Russian SIM cards with affordable data plans during your first 24–48 hours.",
+      },
+      {
+        question: "Who pays for the airport bus transfer and first-week document visits?",
+        answer:
+          "All local transport between the airport, hostel, medical center, and migration offices is organized centrally by the employer and SAV Group's Moscow coordination team.",
+      },
+    ],
+  },
+  {
+    slug: "why-russian-and-european-epc-contractors-are-hiring-from-india",
+    title: "Why Russian, European & GCC Contractors Are Turning to India to Solve Skilled Labor Shortages",
+    titleRu: "Почему строительные и промышленные компании России, Европы и Ближнего Востока привлекают кадры из Индии",
+    excerpt:
+      "An executive briefing for project directors and HR leaders on why trade-tested Indian crews deliver 90–95% client satisfaction, lower turnover, and predictable schedules.",
+    excerptRu:
+      "Аналитический обзор для директоров проектов и HR: почему проверенные бригады из Индии обеспечивают 90–95% удовлетворённости и снижают текучесть.",
+    category: "Global Recruitment",
+    date: "November 2026",
+    isoDate: "2026-11-22",
+    readTime: "6 min read",
+    author: "SAV Group Leadership",
+    authorRole: "Global EPC Workforce Desk",
+    image: imgBlueprintInterview,
+    imageAlt: "Foreign client engineers and Indian specialists reviewing engineering blueprints during candidate interviews",
+    audience: "employer",
+    keywords: [
+      "hire Indian skilled workers Europe Russia GCC",
+      "construction labor shortage solution India",
+      "EPC manpower supply India",
+      "turnkey workforce mobilization India",
+    ],
+    intro:
+      "Across Russia, Eastern Europe, and the Gulf, major EPC contractors are facing the same bottleneck: ambitious infrastructure deadlines colliding with an aging local workforce and volatile regional labor pools. Over the past three years, structured mobilization from India has emerged as the most dependable way to lock in skilled capacity at scale.",
+    sections: [
+      {
+        heading: "1. Depth of Industrial Talent Across Every Trade Layer",
+        paragraphs: [
+          "Unlike smaller source markets that run dry after 30–50 hires, India's multi-state industrial base supplies complete, balanced project crews — from lead engineers and ITR supervisors to certified 6G welders, structural steel fixers, MEP technicians, and heavy equipment operators — all accustomed to working on large-scale international EPC sites.",
+        ],
+      },
+      {
+        heading: "2. Measurable Retention & Total-Cost Advantage",
+        table: {
+          headers: ["Operational Factor", "Ad-Hoc Local / Sub-Contractor Hiring", "SAV Group Turnkey Indian Brigades"],
+          rows: [
+            ["Skill Consistency", "Variable; high rework rates and mid-project churn.", "Pre-tested in Indian workshops + optional 4-day client engineer testing."],
+            ["Multi-Year Retention", "Frequent seasonal walk-offs during peak shifts.", "High loyalty (~30% Year-2 extensions even in winter sites like Malmyzh)."],
+            ["Compliance & Admin Burden", "Internal HR stretched across fragmented agencies.", "Single dual-country partner managing MEA eMigrate, visas, MVD, and camp onboarding."],
+            ["Accountability SLA", "No recourse once workers arrive on site.", "Zero-cost replacement guarantee (proven on 700+ worker VSZhM project)."],
+          ],
+        },
+      },
+      {
+        heading: "3. Direct Engineering Selection Eliminates Guesswork",
+        paragraphs: [
+          "Modern Indian recruitment isn't blind hiring. As shown in the engineering interview above, SAV Group enables client project managers to sit face-to-face with candidates in India (or evaluate recorded 72-hour workshop tests remotely) supported by trilingual engineers so every single hire meets exact project specs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the minimum and maximum batch size SAV Group can mobilize?",
+        answer:
+          "We mobilize targeted specialist teams starting from 10–20 engineers/technicians all the way up to 300–700+ multi-trade turnkey workforces under our MEA 1000+ tier license.",
+      },
+      {
+        question: "Can SAV Group supply bilingual foremen or English-speaking engineers?",
+        answer:
+          "Yes. On large industrial projects like Chelyabinsk (320 personnel), we supply complete leadership layers including English-proficient Lead Engineers, ITR technical staff, and Foremen alongside trade crews.",
+      },
+    ],
+  },
+  {
+    slug: "pre-departure-checklist-flying-from-india-to-russia-for-work",
+    title: "Flying from India to Russia for Work? The Ultimate Pre-Departure Document & Packing Checklist",
+    titleRu: "Вылет из Индии в Россию на работу: полный чек-лист документов и вещей перед поездкой",
+    excerpt:
+      "Save this practical checklist before heading to Delhi or Mumbai airport — covering hand-luggage documents, winter layering essentials, medicines, and customs rules.",
+    excerptRu:
+      "Сохраните этот чек-лист перед вылетом из Дели или Мумбаи: обязательные документы в ручной клади, зимние вещи, аптечка и таможенные правила.",
+    category: "Job Seekers",
+    date: "November 2026",
+    isoDate: "2026-11-08",
+    readTime: "5 min read",
+    author: "SAV Group Mobility Desk",
+    authorRole: "Pre-Departure Briefing Team",
+    image: imgAirportDeparture,
+    imageAlt: "Group of Indian workers with suitcases and travel documents ready for departure at the international airport terminal",
+    audience: "candidate",
+    keywords: [
+      "India to Russia work travel checklist",
+      "documents needed flying to Russia on work visa",
+      "packing list for Indian workers going to Russia",
+      "Delhi to Moscow worker flight tips",
+    ],
+    intro:
+      "Packing smart before your flight from Delhi or Mumbai to Moscow saves money, prevents airport delays, and makes your first month abroad dramatically more comfortable. Here is the exact pre-departure checklist our mobilization coordinators review with every SAV Group batch before boarding.",
+    sections: [
+      {
+        heading: "1. Mandatory Documents (Keep in Hand Luggage — Never Check In!)",
+        bullets: [
+          "Original Passport with valid Russian Work Visa stamped inside (plus 4 photocopies).",
+          "Printed copy of your Official MVD Work Invitation Letter and Employer Offer / Contract.",
+          "DMS Medical Insurance Policy certificate (printed copy + PDF on your phone).",
+          "Notarized Russian translations of your passport & trade certificates (prepared by SAV Group).",
+          "6–8 recent matte passport-size photographs (white background) for local registration cards.",
+          "Confirmed flight itinerary and SAV Group Moscow coordinator emergency contact number written on paper (in case your phone battery dies).",
+        ],
+      },
+      {
+        heading: "2. Smart Packing Essentials for Russian Weather & Hostel Life",
+        table: {
+          headers: ["Category", "Must-Pack Items", "Pro Advice"],
+          rows: [
+            ["Cold-Weather Layers", "2–3 sets of thermal innerwear, wool socks, fleece pullover, warm cap & gloves.", "Heavy work coveralls & winter boots are issued on site — pack warm base layers for arrival."],
+            ["Daily & Hostel Gear", "Universal plug adapter (Type C/F), power bank, slippers, basic toiletries, quick-dry towel.", "Russia uses 220V European two-pin round sockets (same voltage as India)."],
+            ["Personal Medicines", "1-month supply of any prescribed medication with a doctor's English prescription.", "Never carry unprescribed painkillers or restricted sedatives through Russian customs."],
+            ["Food & Comfort", "Sealed packets of dry Indian spices (masala, tea leaves, dry snacks within baggage limit).", "Avoid loose unsealed powders or fresh produce/liquids in hand luggage."],
+          ],
+        },
+      },
+      {
+        heading: "3. Money & Phone Tips Before Boarding",
+        bullets: [
+          "Carry a small amount of cash (USD or RUB equivalent of ₹10,000–₹15,000) for snacks or personal items during Week 1 until your Russian salary card is active. Note that Indian UPI and many Indian debit cards do not work in Russia.",
+          "Install offline Russian–English translation in Google Translate and save your Moscow coordinator's WhatsApp and phone number before leaving India.",
+          "Arrive at the departure terminal at least 4 hours early to check in smoothly with your SAV Group batch coordinator.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I use my Indian ATM card or UPI in Russia?",
+        answer:
+          "No — Indian Visa/Mastercard/RuPay cards and UPI generally do not function in Russia. Carry a small cash buffer for personal expenses during Week 1; our Moscow team helps you open a Russian bank account right after arrival.",
+      },
+      {
+        question: "What baggage allowance do workers usually get on India-to-Moscow flights?",
+        answer:
+          "Standard economy international tickets typically include 20–30 kg checked baggage plus 7 kg cabin luggage (exact weight is printed on your e-ticket issued by SAV Group).",
       },
     ],
   },
