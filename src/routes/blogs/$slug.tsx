@@ -327,10 +327,10 @@ function BlogArticlePage() {
             <div className="text-xs uppercase tracking-wider text-primary-foreground/60">Call / WhatsApp</div>
             <div className="text-lg font-bold mt-1">+7 922 875 60-02</div>
           </a>
-          <a href="mailto:ashish@savgroups.com" className="bg-white/5 border border-white/15 rounded-xl p-6 text-center hover:border-gold/60 transition-colors">
+          <a href="mailto:contact@savgroups.com" className="bg-white/5 border border-white/15 rounded-xl p-6 text-center hover:border-gold/60 transition-colors">
             <Mail className="w-6 h-6 text-gold mx-auto mb-3" />
             <div className="text-xs uppercase tracking-wider text-primary-foreground/60">Email Us</div>
-            <div className="text-lg font-bold mt-1">ashish@savgroups.com</div>
+            <div className="text-lg font-bold mt-1">contact@savgroups.com</div>
           </a>
           <Link
             to="/contact"
