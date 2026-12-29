@@ -2,6 +2,9 @@ import imgCrewSite from "@/assets/crew-site-team.jpg";
 import imgArrivalAirport from "@/assets/blog/arrival_airport.jpg";
 import imgScreeningHall from "@/assets/blog/screening_hall.jpg";
 import imgTradeWelder from "@/assets/blog/trade_test_welder.jpg";
+import imgTradeRebar from "@/assets/blog/trade_test_rebar.jpg";
+import imgSiteBus from "@/assets/blog/site_transfer_bus.jpg";
+import imgSlabSite from "@/assets/blog/slab_foundation_site.jpg";
 import imgMoscowDocs from "@/assets/gallery-moscow-documents.jpg";
 import imgWinterSite from "@/assets/gallery-winter-site.png";
 import imgTeamArrival from "@/assets/gallery-team-arrival.jpg";
@@ -10,6 +13,14 @@ import imgSteelStructure from "@/assets/blog/steel_structure_site.jpg";
 import imgMoscowWelcome from "@/assets/blog/moscow_airport_welcome.jpg";
 import imgBlueprintInterview from "@/assets/blog/blueprint_interview.jpg";
 import imgAirportDeparture from "@/assets/gallery-airport-arrival.jpg";
+import imgEdMoscowSkyline from "@/assets/blog/editorial/moscow-skyline.jpg";
+import imgEdMoscowWinter from "@/assets/blog/editorial/moscow-winter.jpg";
+import imgEdAirportTerminal from "@/assets/blog/editorial/airport-departure.jpg";
+import imgEdMegaproject from "@/assets/blog/editorial/megaproject-infrastructure.jpg";
+import imgEdCrane from "@/assets/blog/editorial/industrial-crane.jpg";
+import imgEdWeldingSparks from "@/assets/blog/editorial/welding-sparks.jpg";
+import imgEdBlueprint from "@/assets/blog/editorial/engineers-blueprint.jpg";
+import imgEdPassportIndia from "@/assets/blog/editorial/passport-india.jpg";
 
 export type BlogCategory =
   | "Job Seekers"
@@ -49,6 +60,11 @@ export interface BlogSection {
   paragraphs?: string[];
   bullets?: string[];
   table?: BlogTable;
+  image?: {
+    src: string;
+    alt: string;
+    caption?: string;
+  };
   callout?: {
     title: string;
     body: string;
@@ -97,8 +113,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "7 min read",
     author: "SAV Group Editorial Team",
     authorRole: "India–Russia Mobility Desk",
-    image: imgArrivalAirport,
-    imageAlt: "Indian workers welcomed at Sheremetyevo International Airport in Moscow by SAV Group",
+    image: imgEdMoscowSkyline,
+    imageAlt: "Golden-hour view of Moscow skyline, Moscow River, and Moscow City business towers",
     featured: true,
     audience: "candidate",
     keywords: [
@@ -130,6 +146,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "Legitimate overseas hiring follows a transparent, auditable sequence in India before you ever board a flight. On SAV Group mobilizations, every candidate completes these verified stages:",
         ],
+        image: {
+          src: imgArrivalAirport,
+          alt: "SAV Group Indian worker batch welcomed at Sheremetyevo International Airport in Moscow",
+          caption: "A SAV Group worker batch arriving at Sheremetyevo International Airport in Moscow after clearing Indian embassy visa stamping.",
+        },
         bullets: [
           "Trade Screening & Practical Test (5–7 days): Shortlisting followed by hands-on workshop evaluation (welding coupons, rebar tying, blueprint reading) — often attended directly by Russian client engineers.",
           "Passport Translation & Notarization (1–2 days): Certified Russian translation and notarization of your passport and trade certificates.",
@@ -144,6 +165,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "Your employer and local coordinator handle mandatory post-arrival legalization during your first week on Russian soil so you work 100% legally:",
         ],
+        image: {
+          src: imgMoscowDocs,
+          alt: "SAV Group Indian workers completing official document submission in Moscow",
+          caption: "Coordinated group document submission in Moscow escorted by SAV Group's Russian compliance team.",
+        },
         bullets: [
           "Migration Registration (Day 1): Official registration at your hostel or site camp address.",
           "Russian Medical Checkup (1 day exam, ~5 days for results): Mandatory health clearance required by Russian law.",
@@ -222,6 +248,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "In 2025, SAV Group scaled into large-batch turnkey industrial projects, managing every step from 4-day client trade tests in India to airport arrival, legalization, and 24/7 camp coordination:",
         ],
+        image: {
+          src: imgSteelStructure,
+          alt: "Completed industrial steel framework and floor on Project VSZhM",
+          caption: "Completed structural steel frame and concrete foundation on Project VSZhM (700+ workers mobilized for PROMSTROY LLC).",
+        },
         table: {
           headers: ["Project / Region", "Scale Deployed", "Key Operational Highlight"],
           rows: [
@@ -276,8 +307,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     author: "SAV Group Technical Desk",
     authorRole: "Trade Testing & Assessment",
-    image: imgTradeWelder,
-    imageAlt: "Skilled welder undergoing live practical pipe-welding test in India",
+    image: imgEdBlueprint,
+    imageAlt: "Technical engineering blueprint and floor plan used in industrial trade assessments",
     audience: "candidate",
     keywords: [
       "skills appreciated by foreign recruiters",
@@ -293,12 +324,22 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "During our Chelyabinsk 320-worker selection drive, client engineers interviewed pipe fitters and steel erectors directly over technical blueprints. A fitter who can interpret isometric drawings, tolerances, and weld symbols independently saves supervisors hours every shift and consistently commands senior pay bands.",
         ],
+        image: {
+          src: imgBlueprintInterview,
+          alt: "Client engineers reviewing technical drawings with Indian candidates",
+          caption: "Live technical blueprint-reading interviews conducted jointly by client engineers and SAV Group coordinators.",
+        },
       },
       {
         heading: "2. First-Time-Right Practical Craftsmanship",
         paragraphs: [
           "Foreign recruiters judge tradespeople by measurable output, not years written on paper. In welding and civil trade tests, assessors look closely at:",
         ],
+        image: {
+          src: imgTradeRebar,
+          alt: "Skilled steel fixer undergoing practical rebar-tying trade test",
+          caption: "Hands-on rebar tying and civil trade testing ensures candidates meet international speed and accuracy standards before departure.",
+        },
         bullets: [
           "Welders (6G / TIG / MIG / ARC): Clean root penetration, zero slag inclusions or porosity, steady travel speed, and adherence to WPS specs.",
           "Steel Fixers & Formwork Carpenters: Accurate spacing, tight rebar ties, plumb alignment, and clean material handling without waste.",
@@ -354,8 +395,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     author: "SAV Group Operations",
     authorRole: "Russia On-Site Support",
-    image: imgWinterSite,
-    imageAlt: "SAV Group Indian workforce team dressed for winter operations in Russia",
+    image: imgEdMoscowWinter,
+    imageAlt: "Snowy winter evening in Moscow at Saint Basil's Cathedral and Red Square",
     audience: "candidate",
     keywords: [
       "cost of living in Russia for Indians",
@@ -386,6 +427,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "From Moscow to Chelyabinsk and Khabarovsk Krai (Malmyzh), proper winter gear makes all the difference. Employers provide insulated winter coveralls, thermal boots, hard-hat liners, and high-visibility jackets rated for sub-zero temperatures.",
         ],
+        image: {
+          src: imgWinterSite,
+          alt: "SAV Group Indian workforce team wearing insulated winter coats on a Russian project site",
+          caption: "Indian specialists outfitted in full winter gear with site leadership during winter deployment in Russia.",
+        },
         bullets: [
           "Layering beats a single heavy coat: thermal base layers + fleece mid-layer + insulated windproof outer PPE.",
           "Warm indoor camps and hostels across Russia are centrally heated 24/7 to 20–24°C throughout winter.",
@@ -397,6 +443,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "During onboarding, our Moscow team assists every worker with opening a Russian bank account, activating SNILS and Gosuslugi profiles, and understanding safe remittance channels back to India. Having 24/7 Hindi/English/Russian coordinators removes the stress of navigating a new country alone.",
         ],
+        image: {
+          src: imgSiteBus,
+          alt: "High-visibility crew waving on charter site transfer bus",
+          caption: "Organized charter bus transfers carry deployed crews safely between project camps and active worksites.",
+        },
       },
     ],
     faqs: [
@@ -468,6 +519,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "Because SAV Group operates both a licensed Indian recruitment operator (SAV Group Private Limited, MEA RA B-3554/MUM/COM/1000+/5/11559/2026) and Russian legal entities (OOO SAV Group, INN 9729422007 & IP Shishenya V.Y., INN 61320476222), employers work with one accountable partner across both borders:",
         ],
+        image: {
+          src: imgEdAirportTerminal,
+          alt: "Sheremetyevo International Airport Terminal B interior in Moscow",
+          caption: "Sheremetyevo International Airport Terminal B in Moscow — where SAV Group's local team meets incoming worker batches.",
+        },
         bullets: [
           "Candidate sourcing, practical trade testing, and client engineer interviews in India.",
           "Passport translations, notarization, DMS medical insurance (3 yrs VKS / 1 yr standard), and Russian Embassy visa filing.",
@@ -503,8 +559,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "5 min read",
     author: "Ashish Dubey",
     authorRole: "General Manager, SAV Group",
-    image: imgScreeningHall,
-    imageAlt: "Large candidate screening and briefing session hosted by SAV Group in India",
+    image: imgEdMegaproject,
+    imageAlt: "Illuminated industrial plant and refinery complex at twilight",
     audience: "employer",
     keywords: [
       "choose international recruitment agency India",
@@ -526,6 +582,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "Paper resumes rarely tell the whole story for welders, pipe fitters, steel fixers, or heavy-equipment operators. A serious manpower partner operates or partners with dedicated trade-test workshops where candidates perform real timed tasks under engineering supervision.",
         ],
+        image: {
+          src: imgScreeningHall,
+          alt: "Candidate briefing and large-scale screening session in India",
+          caption: "Pre-screening and briefing hall in India before candidates proceed to hands-on workshop trade tests.",
+        },
       },
       {
         heading: "3. Check Replacement Guarantees & Post-Arrival Accountability",
@@ -573,8 +634,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     author: "SAV Group Compliance Desk",
     authorRole: "Mumbai & Moscow Legal Team",
-    image: imgTeamArrival,
-    imageAlt: "Verified Indian workers holding official employment documents and passports upon arrival in Russia with SAV Group",
+    image: imgEdPassportIndia,
+    imageAlt: "Republic of India passport inside a travel document organizer",
     audience: "candidate",
     keywords: [
       "verify MEA license recruitment agency India",
@@ -621,6 +682,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "With a legitimate dual-country operator like SAV Group, you know the exact project, pass a real trade test, receive notarized translations and official embassy visa stamping, travel with a coordinated batch, and are met directly inside the destination airport with your paperwork in hand.",
         ],
+        image: {
+          src: imgTeamArrival,
+          alt: "Verified Indian workers holding official legal packets after arriving in Russia",
+          caption: "Legal MEA-compliant deployment: workers holding their verified documentation packets immediately after arrival in Russia.",
+        },
       },
     ],
     faqs: [
@@ -650,8 +716,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "7 min read",
     author: "SAV Group Technical Desk",
     authorRole: "Engineering & Trade Assessment",
-    image: imgWeldSamples,
-    imageAlt: "Welded steel test plates marked OK after practical welder trade evaluation at SAV Group testing center",
+    image: imgEdWeldingSparks,
+    imageAlt: "Industrial welders in protective hoods welding steel with bright sparks flying",
     audience: "candidate",
     keywords: [
       "6G welder trade test India",
@@ -667,6 +733,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "On major mobilizations like our 320-person Chelyabinsk industrial project, foreign client engineers fly directly to India alongside SAV Group's technical evaluators. Every candidate is tested hands-on across practical stations rather than hired off a CV.",
         ],
+        image: {
+          src: imgTradeWelder,
+          alt: "Indian welder performing live pipe welding test in workshop",
+          caption: "Live pipe-welding workshop evaluation conducted under engineering supervision prior to selection.",
+        },
         table: {
           headers: ["Trade Category", "Practical Test Task", "Top Reasons Candidates Fail"],
           rows: [
@@ -678,6 +749,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         heading: "2. Five Details Foreign Welding Inspectors Check Immediately",
+        image: {
+          src: imgWeldSamples,
+          alt: "Steel welding test coupons marked OK after visual inspection",
+          caption: "Actual steel weld coupons inspected and approved ('OK') on the SAV Group testing floor.",
+        },
         bullets: [
           "Pre-Weld Preparation: Checking root gap (typically 2.5–3.2 mm), land thickness, and grinding mill scale cleanly before striking an arc.",
           "Inter-Pass Cleaning: Wire-brushing and chipping slag thoroughly between passes — inspectors watch your discipline even before the final weld is cool.",
@@ -724,8 +800,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     author: "SAV Group Recruitment Desk",
     authorRole: "Global Workforce Insights",
-    image: imgSteelStructure,
-    imageAlt: "Large-scale industrial steel structure and concrete floor completed on Project VSZhM with SAV Group workforce",
+    image: imgEdCrane,
+    imageAlt: "Industrial red tower cranes rising over a major construction project",
     audience: "both",
     keywords: [
       "highest paying blue collar jobs abroad for Indians",
@@ -759,6 +835,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "Employers face the biggest schedule bottlenecks in technical execution — one delayed welding bay or crane lift can hold up 50 civil workers. Because of that multiplier effect, foreign contractors gladly invest in VKS visas, higher overtime rates, and multi-year retention bonuses for verified specialists.",
         ],
+        image: {
+          src: imgSlabSite,
+          alt: "Heavy reinforced concrete foundation and crane operations on a major site",
+          caption: "Skilled steel fixers, crane operators, and formwork crews keep multi-million-dollar industrial schedules moving.",
+        },
       },
       {
         heading: "3. How to Move Up from Helper to Senior Technician",
@@ -813,6 +894,11 @@ export const BLOG_POSTS: BlogPost[] = [
         paragraphs: [
           "The moment your flight lands in Moscow (such as Sheremetyevo International Airport), our Russian leadership and bilingual coordinators wait directly outside arrivals with an official welcome banner. After checking passports and migration cards issued at border control, the group boards a pre-arranged charter bus directly to the project hostel or camp for a hot meal and rest.",
         ],
+        image: {
+          src: imgEdAirportTerminal,
+          alt: "Modern interior of Sheremetyevo International Airport Terminal B in Moscow",
+          caption: "Sheremetyevo International Airport Terminal B — the main gateway where SAV Group coordinators greet incoming batches.",
+        },
       },
       {
         heading: "Days 2–5: Complete Legalization, Banking & SIM Cards",
@@ -868,8 +954,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "6 min read",
     author: "SAV Group Leadership",
     authorRole: "Global EPC Workforce Desk",
-    image: imgBlueprintInterview,
-    imageAlt: "Foreign client engineers and Indian specialists reviewing engineering blueprints during candidate interviews",
+    image: imgSteelStructure,
+    imageAlt: "Large industrial steel framework erected by SAV Group deployed workforce",
     audience: "employer",
     keywords: [
       "hire Indian skilled workers Europe Russia GCC",
@@ -901,8 +987,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "3. Direct Engineering Selection Eliminates Guesswork",
         paragraphs: [
-          "Modern Indian recruitment isn't blind hiring. As shown in the engineering interview above, SAV Group enables client project managers to sit face-to-face with candidates in India (or evaluate recorded 72-hour workshop tests remotely) supported by trilingual engineers so every single hire meets exact project specs.",
+          "Modern Indian recruitment isn't blind hiring. As shown in the engineering interview below, SAV Group enables client project managers to sit face-to-face with candidates in India (or evaluate recorded 72-hour workshop tests remotely) supported by trilingual engineers so every single hire meets exact project specs.",
         ],
+        image: {
+          src: imgBlueprintInterview,
+          alt: "Russian and Indian engineers conducting live technical blueprint interviews",
+          caption: "Client engineers directly assessing candidate blueprint literacy in India before sponsoring work permits.",
+        },
       },
     ],
     faqs: [
@@ -932,8 +1023,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "5 min read",
     author: "SAV Group Mobility Desk",
     authorRole: "Pre-Departure Briefing Team",
-    image: imgAirportDeparture,
-    imageAlt: "Group of Indian workers with suitcases and travel documents ready for departure at the international airport terminal",
+    image: imgEdAirportTerminal,
+    imageAlt: "Modern international airport departure and arrival concourse",
     audience: "candidate",
     keywords: [
       "India to Russia work travel checklist",
@@ -946,6 +1037,11 @@ export const BLOG_POSTS: BlogPost[] = [
     sections: [
       {
         heading: "1. Mandatory Documents (Keep in Hand Luggage — Never Check In!)",
+        image: {
+          src: imgEdPassportIndia,
+          alt: "Indian passport in a protective travel wallet",
+          caption: "Keep your original Indian passport, stamped work visa, MVD invitation, and DMS medical insurance together in hand luggage.",
+        },
         bullets: [
           "Original Passport with valid Russian Work Visa stamped inside (plus 4 photocopies).",
           "Printed copy of your Official MVD Work Invitation Letter and Employer Offer / Contract.",
@@ -969,6 +1065,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         heading: "3. Money & Phone Tips Before Boarding",
+        image: {
+          src: imgAirportDeparture,
+          alt: "SAV Group Indian worker batch ready for boarding at the airport terminal",
+          caption: "A coordinated SAV Group departure batch assembled at the international terminal prior to boarding for Moscow.",
+        },
         bullets: [
           "Carry a small amount of cash (USD or RUB equivalent of ₹10,000–₹15,000) for snacks or personal items during Week 1 until your Russian salary card is active. Note that Indian UPI and many Indian debit cards do not work in Russia.",
           "Install offline Russian–English translation in Google Translate and save your Moscow coordinator's WhatsApp and phone number before leaving India.",

@@ -169,6 +169,25 @@ function BlogArticlePage() {
                 </p>
               ))}
 
+              {sec.image && (
+                <figure className="my-7 rounded-xl overflow-hidden border border-border shadow-elegant bg-secondary/40">
+                  <div className="aspect-[16/10] overflow-hidden bg-navy">
+                    <img
+                      src={sec.image.src}
+                      alt={sec.image.alt}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  {sec.image.caption && (
+                    <figcaption className="px-4 py-3 text-xs text-muted-foreground border-t border-border bg-secondary/60 flex items-center gap-2">
+                      <span className="w-4 h-0.5 bg-gold shrink-0" />
+                      <span>{sec.image.caption}</span>
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+
               {sec.bullets && (
                 <ul className="space-y-3 my-5">
                   {sec.bullets.map((item, idx) => (
