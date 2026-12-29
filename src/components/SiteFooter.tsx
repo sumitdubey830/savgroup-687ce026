@@ -23,6 +23,9 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm text-primary-foreground/70">
             <li><Link to="/" className="hover:text-gold transition-colors">{t("nav.home")}</Link></li>
             <li><Link to="/about" className="hover:text-gold transition-colors">{t("nav.about")}</Link></li>
+            <li><Link to="/team" className="hover:text-gold transition-colors">{t("nav.team")}</Link></li>
+            <li><Link to="/blogs" className="hover:text-gold transition-colors">{t("nav.blogs")}</Link></li>
+            <li><Link to="/case-studies" className="hover:text-gold transition-colors">{t("nav.caseStudies")}</Link></li>
             <li><Link to="/services" className="hover:text-gold transition-colors">{t("nav.services")}</Link></li>
             <li><Link to="/gallery" className="hover:text-gold transition-colors">{t("nav.gallery")}</Link></li>
             <li><Link to="/contact" className="hover:text-gold transition-colors">{t("nav.contact")}</Link></li>

@@ -8,6 +8,9 @@ const en: Dict = {
   // Nav
   "nav.home": "Home",
   "nav.about": "About",
+  "nav.team": "Our Team",
+  "nav.blogs": "Blogs",
+  "nav.caseStudies": "Case Studies",
   "nav.services": "Services",
   "nav.contact": "Contact",
   "nav.gallery": "Our Work",
@@ -288,6 +291,9 @@ const ru: Dict = {
   // Nav
   "nav.home": "Главная",
   "nav.about": "О нас",
+  "nav.team": "Наша команда",
+  "nav.blogs": "Блог",
+  "nav.caseStudies": "Кейсы",
   "nav.services": "Услуги",
   "nav.contact": "Контакты",
   "nav.gallery": "Наши работы",
